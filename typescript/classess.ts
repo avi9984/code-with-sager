@@ -26,4 +26,5 @@ let creata = new Cars("MRF", "1.5 petrol", "left right", "green", 4)
 
 console.log(creata)
 
-
+let sum=creata.fun(10,10)
+console.log(sum)
