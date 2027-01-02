@@ -15,16 +15,30 @@ class Cars {
         this.seat = seat
     }
 
-    fun(a:number,b:number):number{
-        console.log("values is a",a)
-        console.log("values is b",b)
-        return a+b
+    fun(a: number, b: number): number { // method
+        console.log("values is a", a)
+        console.log("values is b", b)
+        return a + b
+    }
+
+    getter() {
+        console.log(this.tiers)
+        console.log(this.engine)
+        console.log(this.door)
+        console.log(this.color)
+        console.log(this.seat)
     }
 }
 
 let creata = new Cars("MRF", "1.5 petrol", "left right", "green", 4)
 
-console.log(creata)
+// console.log(creata)
 
-let sum=creata.fun(10,10)
-console.log(sum)
+let sum = creata.fun(10, 10)
+// console.log(sum)
+
+let thar = new Cars("CAT", "1232 diesle", "4", "black", 4);
+
+
+creata.getter()
+thar.getter()
